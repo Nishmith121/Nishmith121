@@ -2,6 +2,10 @@
 
 I'm a **final-year B.Tech student in Information Science and Engineering** at MS Ramaiah University of Applied Sciences (Class of 2027). I love building new things that help people — from AI-powered dashboards to industrial monitoring systems.
 
+## 🔍 Interests
+
+I'm focused on practical **AI, Machine Learning, Data Analytics, and Software Development**, particularly:
+
 ## 🔗 Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-s-nishmith-yadav-2b1755353)
