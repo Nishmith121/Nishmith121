@@ -6,6 +6,8 @@ I'm a **final-year B.Tech student in Information Science and Engineering** at MS
 
 I'm focused on practical **AI, Machine Learning, Data Analytics, and Software Development**, particularly:
 
+- 🤖 **Applied AI/ML** — using LLM ensembles, predictive models, and computer vision to solve real-world data problems
+
 ## 🔗 Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-s-nishmith-yadav-2b1755353)
