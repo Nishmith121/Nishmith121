@@ -50,5 +50,15 @@ Here are some projects I'm particularly proud of:
 
 <table>
 <tr>
+<td width="33%" valign="top">
+
+### [Turbine IQ](https://github.com/Nishmith121/-TurbineIQ)
+*AI-powered educational platform for turbine simulation & diagnostics*
+
+React Three Fiber • Web Serial API • Gemini AI • ML
+
+An educational platform with a 3D assembly/simulation visualizer, live Arduino sensor streaming into a browser-based oscilloscope, and Gemini Vision AI for automated prototype diagnostics — with regression models trained on SCADA data for predictive performance analysis.
+
+</td>
 </tr>
 </table>
