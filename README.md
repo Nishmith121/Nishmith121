@@ -70,5 +70,15 @@ React • Node.js • Express • PostgreSQL • Leaflet
 A full-stack MRV registry and blue carbon credit marketplace empowering coastal communities to register restoration plots, log daily geotagged stewardship evidence, and tokenize verified credits for direct community payouts.
 
 </td>
+<td width="33%" valign="top">
+
+### [Karnataka Census](https://github.com/Nishmith121/Karnataka-census)
+*Regional data analytics & socio-economic census dashboard*
+
+Python • Streamlit • Plotly • GeoPandas • Folium
+
+An interactive geospatial analytics dashboard visualizing demographic, economic, and agricultural indicators across all 31 districts of Karnataka with dynamic choropleth maps, district comparisons, and state rankings.
+
+</td>
 </tr>
 </table>
