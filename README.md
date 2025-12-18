@@ -60,5 +60,15 @@ React Three Fiber • Web Serial API • Gemini AI • ML
 An educational platform with a 3D assembly/simulation visualizer, live Arduino sensor streaming into a browser-based oscilloscope, and Gemini Vision AI for automated prototype diagnostics — with regression models trained on SCADA data for predictive performance analysis.
 
 </td>
+<td width="33%" valign="top">
+
+### [Green Carbon](https://github.com/Nishmith121/Green-Carbon)
+*Coastal restoration registry, stewardship ledger & open carbon credit marketplace*
+
+React • Node.js • Express • PostgreSQL • Leaflet
+
+A full-stack MRV registry and blue carbon credit marketplace empowering coastal communities to register restoration plots, log daily geotagged stewardship evidence, and tokenize verified credits for direct community payouts.
+
+</td>
 </tr>
 </table>
