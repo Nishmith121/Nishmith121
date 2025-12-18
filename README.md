@@ -41,3 +41,14 @@ Here are some of the technologies I actively work with:
 ![Firebase](https://img.shields.io/badge/FIREBASE-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## ✨ Highlighted Projects
+
+Here are some projects I'm particularly proud of:
+
+<table>
+<tr>
+</tr>
+</table>
