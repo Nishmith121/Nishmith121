@@ -1,3 +1,9 @@
 # Hi there, I'm A S Nishmith 👋
 
 I'm a **final-year B.Tech student in Information Science and Engineering** at MS Ramaiah University of Applied Sciences (Class of 2027). I love building new things that help people — from AI-powered dashboards to industrial monitoring systems.
+
+## 🔗 Links
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-s-nishmith-yadav-2b1755353)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nishmith121)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadavnishmith@gmail.com)
