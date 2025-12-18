@@ -86,3 +86,10 @@ An interactive geospatial analytics dashboard visualizing demographic, economic,
 Also worth a look: **[Hydro (Digital Twin)](https://github.com/Nishmith121/project_hydrolic)** — a real-time Industrial IoT monitoring system with a 3D digital twin (Three.js), Modbus hardware communication, and InfluxDB-backed predictive maintenance.
 
 You can explore more of my work in my [repositories tab](https://github.com/Nishmith121?tab=repositories)!
+
+---
+
+## 🏆 Achievements
+
+- 🏅 Finalist, national-level hackathon
+- 🥇 1st Place, Anokhi 2026 — "Egg Drop" engineering challenge
