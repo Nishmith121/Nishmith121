@@ -6,10 +6,10 @@ I'm a **final-year B.Tech student in Information Science and Engineering** at MS
 
 I'm focused on practical **AI, Machine Learning, Data Analytics, and Software Development**, particularly:
 
-- 🤖 **Applied AI/ML** — using LLM ensembles, predictive models, and computer vision to solve real-world data problems
-- 📊 **Data Storytelling** — automating the path from raw datasets to clear visualizations and narratives
-- 💻 **Software Development** — building full-stack web applications, scalable backend systems, and responsive user interfaces
-- 🏭 **Industrial IoT & Digital Twins** — real-time sensor monitoring, predictive maintenance, and simulation for machine systems
+-  **Applied AI/ML** — using LLM ensembles, predictive models, and computer vision to solve real-world data problems
+-  **Data Storytelling** — automating the path from raw datasets to clear visualizations and narratives
+-  **Software Development** — building full-stack web applications, scalable backend systems, and responsive user interfaces
+-  **Industrial IoT & Digital Twins** — real-time sensor monitoring, predictive maintenance, and simulation for machine systems
 
 ## 🔗 Links
 
